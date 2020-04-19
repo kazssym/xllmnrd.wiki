@@ -12,6 +12,7 @@ For more information about XLLMNRD, visit the [project home][].
 [Samba]: http://www.samba.org/
 
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/xllmnrd)
+
 # Using this repository
 
 This section describes supplementary information about this repository and its associated services.

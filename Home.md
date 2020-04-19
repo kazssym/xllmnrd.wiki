@@ -11,8 +11,7 @@ For more information about XLLMNRD, visit the [project home][].
 [RFC 4795]: http://tools.ietf.org/html/rfc4795 "Link-Local Multicast Name Resolution (LLMNR)"
 [Samba]: http://www.samba.org/
 
-[![(Inspecode Report)](https://inspecode.rocro.com/badges/bitbucket.org/kazssym/xllmnrd-git/report?token=OQfFJA7o_9xOkXbj26yg-ffxsWtWpBW5tiR6bzNoXwY&branch=master)](https://inspecode.rocro.com/reports/bitbucket.org/kazssym/xllmnrd-git/branch/master/summary)
-
+[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/xllmnrd)
 # Using this repository
 
 This section describes supplementary information about this repository and its associated services.

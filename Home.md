@@ -37,12 +37,3 @@ The [Implementation Status](Implementation_Status) page describes the standard c
 ## Links
 
 * [XLLMNRD on Open Hub](https://www.openhub.net/p/xllmnrd).
-
----
-
-# Leftovers
-
-**Note:** The following contents will be moved to the [new project home][project home].
-
-* [Introduction to xllmnrd](Introduction)
-* [About versions](Versions)

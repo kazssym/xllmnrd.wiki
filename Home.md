@@ -11,6 +11,10 @@ For more information about XLLMNRD, visit the [project home][].
 
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/xllmnrd)
 
+## Status
+
+[![(Azure Pipelines build status)](https://dev.azure.com/kazssym/XLLMNRD/_apis/build/status/vx68k.xllmnrd?branchName=master)](https://dev.azure.com/kazssym/XLLMNRD/_build/latest?definitionId=7&branchName=master)
+
 # Using this repository
 
 This section describes supplementary information about this repository and its associated services.

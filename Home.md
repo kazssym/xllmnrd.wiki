@@ -17,11 +17,9 @@ See the [README file][] and the [home page][] for basic information.
 
 ## Status
 
+The latest stable release is version 2.1.
+
 [![(Azure Pipelines: build status)](https://dev.azure.com/kazssym/XLLMNRD/_apis/build/status/vx68k.xllmnrd?branchName=master)](https://dev.azure.com/kazssym/XLLMNRD/_build/latest?definitionId=7&branchName=master)
-
-# Using this repository
-
-This section describes supplementary information about this repository and its associated services.
 
 ## About branches and tags
 

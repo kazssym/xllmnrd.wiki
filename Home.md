@@ -9,11 +9,13 @@ For more information about XLLMNRD, visit the [project home][].
 [RFC 4795]: http://tools.ietf.org/html/rfc4795 "Link-Local Multicast Name Resolution (LLMNR)"
 [Samba]: http://www.samba.org/
 
+[![(Chat)](https://img.shields.io/gitter/room/vx68k/xllmnrd.svg)](https://gitter.im/vx68k/xllmnrd)
+
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/xllmnrd)
 
 ## Status
 
-[![(Azure Pipelines build status)](https://dev.azure.com/kazssym/XLLMNRD/_apis/build/status/vx68k.xllmnrd?branchName=master)](https://dev.azure.com/kazssym/XLLMNRD/_build/latest?definitionId=7&branchName=master)
+[![(Azure Pipelines: build status)](https://dev.azure.com/kazssym/XLLMNRD/_apis/build/status/vx68k.xllmnrd?branchName=master)](https://dev.azure.com/kazssym/XLLMNRD/_build/latest?definitionId=7&branchName=master)
 
 # Using this repository
 

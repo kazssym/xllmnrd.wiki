@@ -13,8 +13,6 @@ See the [README file][] and the [home page][] for basic information.
 
 [![(Chat)](https://img.shields.io/gitter/room/vx68k/xllmnrd.svg)](https://gitter.im/vx68k/xllmnrd)
 
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/xllmnrd)
-
 ## Status
 
 The latest stable release is version 2.1.

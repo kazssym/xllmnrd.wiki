@@ -1,5 +1,3 @@
-# Introduction
-
 XLLMNRD is an IPv6 [LLMNR][RFC 4795] responder daemon (primarily for GNU/Linux operating systems).
 It allows Microsoft Windows clients to get the IPv6 address of a server on the same local network
 _without any DNS configuration_ and

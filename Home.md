@@ -3,9 +3,11 @@ It allows Microsoft Windows clients to get the IPv6 address of a server on the s
 _without any DNS configuration_ and
 effectively complements IPv4-only NetBIOS name resolution provided by [Samba][].
 
-For more information about XLLMNRD, visit the [project home][].
+See the [README file][] and the [home page][] for basic information.
 
-[Project home]: <http://www.vx68k.org/xllmnrd> "The XLLMNRD Project"
+[README file]: https://github.com/vx68k/xllmnrd/blob/master/README.md
+[Home page]: https://www.vx68k.org/xllmnrd
+
 [RFC 4795]: http://tools.ietf.org/html/rfc4795 "Link-Local Multicast Name Resolution (LLMNR)"
 [Samba]: http://www.samba.org/
 

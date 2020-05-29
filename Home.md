@@ -21,15 +21,6 @@ The latest stable release is version 2.1.
 
 [![(Azure Pipelines: build status)](https://dev.azure.com/kazssym/XLLMNRD/_apis/build/status/vx68k.xllmnrd?branchName=master)](https://dev.azure.com/kazssym/XLLMNRD/_build/latest?definitionId=7&branchName=master)
 
-## About branches and tags
-
-This repository has the following branches:
-
-* The _default_ branch contains the code that will eventually be released.
-  All feature branches that are ready for release will be merged back to this branch.
-* release
-* feature/\*
-
 ## Issue tracking
 
 This project has a [Bountysource][] project page as below.

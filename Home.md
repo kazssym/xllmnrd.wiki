@@ -11,11 +11,12 @@ See the [README file][] and the [home page][] for basic information.
 [RFC 4795]: http://tools.ietf.org/html/rfc4795 "Link-Local Multicast Name Resolution (LLMNR)"
 [Samba]: http://www.samba.org/
 
+[![(Snap Store version)](https://snapcraft.io//xllmnrd/badge.svg)](https://snapcraft.io/xllmnrd)
 [![(Chat)](https://img.shields.io/gitter/room/vx68k/xllmnrd.svg)](https://gitter.im/vx68k/xllmnrd)
 
 ## Status
 
-The latest stable release is version 2.1.
+The latest stable release is version 4.0.
 
 [![(Azure Pipelines: build status)](https://dev.azure.com/kazssym/XLLMNRD/_apis/build/status/vx68k.xllmnrd?branchName=master)](https://dev.azure.com/kazssym/XLLMNRD/_build/latest?definitionId=7&branchName=master)
 

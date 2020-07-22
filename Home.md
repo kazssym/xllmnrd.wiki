@@ -26,7 +26,7 @@ If you want an issue to be resolved sooner than others, you can post a bounty fo
 
 ## Implementation notes
 
-The [Implementation Status](Implementation_Status) page describes the standard conformance.
+The [Implementation Status](Implementation%20Status) page describes the standard conformance.
 
 ## Links
 

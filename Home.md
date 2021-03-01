@@ -13,7 +13,8 @@ See the [README file][] and the [home page][] for basic information.
 
 The latest stable release is version 4.0.
 
-[![(Azure Pipelines: build status)](https://dev.azure.com/kazssym/XLLMNRD/_apis/build/status/vx68k.xllmnrd?branchName=master)](https://dev.azure.com/kazssym/XLLMNRD/_build/latest?definitionId=7&branchName=master)
+[![(Azure Pipelines: build status)](https://dev.azure.com/kazssym/XLLMNRD/_apis/build/status/vx68k.xllmnrd?branchName=master&stageName=Default)](https://dev.azure.com/kazssym/XLLMNRD/_build/latest?definitionId=7&branchName=master)
+[![(SonarCloud: Quality Gate status)](https://sonarcloud.io/api/project_badges/measure?project=vx68k_xllmnrd&metric=alert_status)](https://sonarcloud.io/dashboard?id=vx68k_xllmnrd)
 
 ## Issue tracking
 
